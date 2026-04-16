@@ -1,0 +1,10 @@
+config_version=5
+
+[application]
+
+config/name="Clickertools Module Tests"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[autowork]
+
+run_tests_on_startup=true
